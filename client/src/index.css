@@ -276,6 +276,9 @@ textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 4px rgba(37, 99, 2
 .welcome-history { width: fit-content; margin: 15px auto 0; display: inline-flex; align-items: center; gap: 7px; border: 0; background: transparent; color: var(--slate); font-size: 16px; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(80, 97, 127, 0.32); text-underline-offset: 4px; }
 .welcome-history:hover { color: var(--blue); }
 .welcome-history svg { width: 17px; height: 17px; }
+.welcome-privacy-note { max-width: 430px; margin: 18px 0 0; padding: 13px 0 0; border-top: 1px solid rgba(219, 229, 244, 0.9); color: var(--slate); font-size: 14px; line-height: 1.38; }
+.welcome-privacy-note p { color: var(--navy); font-size: 14px; font-weight: 700; }
+.welcome-privacy-note span { display: block; margin-top: 3px; }
 
 .field-group { display: grid; gap: 7px; }
 .field-input-wrap { position: relative; }
