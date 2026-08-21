@@ -401,6 +401,10 @@ export default function Home() {
               Begin <ArrowRight aria-hidden="true" />
             </button>
             <button className="welcome-history" onClick={() => setHistoryOpen(true)}><History aria-hidden="true" /> My previous starters</button>
+         <section className="welcome-privacy-note" aria-label="Privacy information">
+  <p>Your privacy matters</p>
+  <span>Your answers stay in this browser unless you choose to copy them into ChatGPT. Saved starters are stored only on this browser and device.</span>
+</section>
           </div>
         )}
 
