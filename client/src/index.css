@@ -279,6 +279,7 @@ textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 4px rgba(37, 99, 2
 .welcome-privacy-note { max-width: 430px; margin: 18px 0 0; padding: 13px 0 0; border-top: 1px solid rgba(219, 229, 244, 0.9); color: var(--slate); font-size: 14px; line-height: 1.38; }
 .welcome-privacy-note p { color: var(--navy); font-size: 14px; font-weight: 700; }
 .welcome-privacy-note span { display: block; margin-top: 3px; }
+.welcome-privacy-note .welcome-privacy-link { display: inline-block; margin-top: 6px; color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
 .field-group { display: grid; gap: 7px; }
 .field-input-wrap { position: relative; }
