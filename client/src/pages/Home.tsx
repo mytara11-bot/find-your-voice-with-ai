@@ -404,6 +404,7 @@ export default function Home() {
          <section className="welcome-privacy-note" aria-label="Privacy information">
   <p>Your privacy matters</p>
   <span>Your answers stay in this browser unless you choose to copy them into ChatGPT. Saved starters are stored only on this browser and device.</span>
+  <span className="welcome-voice-note">If you use voice input, your browser may send your audio to an external speech recognition service to turn it into text. AI Doable doesn't receive or keep your audio.</span>
   <a className="welcome-privacy-link" href="https://aidoable.com/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
 </section>
           </div>
